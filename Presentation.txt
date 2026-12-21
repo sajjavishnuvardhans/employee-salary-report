@@ -1,0 +1,6 @@
+Presentation - 5 Minutes
+Question: Which department pays highest?
+Bar Chart - Finance highest Rs.90,000
+Histogram - Most earn 30k to 60k
+Box Plot - IT has widest range
+Recommendation: Review Sales salary, Focus training in Chennai
