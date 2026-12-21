@@ -1,0 +1,7 @@
+Write 3 lines on when you would use conda instead of venv?
+
+I would use Conda when working on data science and machine learning projects that require many scientific libraries.
+
+Conda can manage both Python packages and non-Python dependencies, such as compiled libraries.
+
+I would prefer Conda when managing different Python versions and complex environments across multiple projects
